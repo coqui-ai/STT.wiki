@@ -1,0 +1,1 @@
+For details on the project governance [see the CODE_OWNERS.rst file](https://github.com/coqui-ai/STT/blob/main/CODE_OWNERS.rst).
