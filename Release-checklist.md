@@ -1,15 +1,15 @@
-* [ ] Create release branch in https://github.com/mozilla/DeepSpeech-examples
+* [ ] Create release branch in https://github.com/coqui-ai/STT-examples
   * [ ] Uplift new examples and modifications in latest stable branch into master
   * [ ] Make any modifications necessary for compatibility with new DS version
   * [ ] Branch from master into new release branch (e.g. r0.8 for DS v0.8.x, or r1.0 for DS v1.0.x)
-* [ ] Create release branch in https://github.com/mozilla/DeepSpeech
+* [ ] Create release branch in https://github.com/coqui-ai/STT
   * [ ] Branch from master into new release branch (e.g. r0.8 for DS v0.8.x, or r1.0 for DS v1.0.x)
   * [ ] Push new branch with no extra commits to GitHub
   * [ ] Create a local branch based on the branch created above
   * [ ] Change `.taskcluster.yml` and `taskcluster/github-events.cyml` to reference the new branch instead of master
   * [ ] Change `EXAMPLES_CHECKOUT_TARGET` in `taskcluster/win-opt-base.tyml` and `examples-base.tyml` to checkout the new release branch instead of master
 
-        $ cd DeepSpeech
+        $ cd STT
         $ git checkout master && git pull
         $ git checkout -b r0.8
         $ git push origin r0.8
@@ -36,14 +36,14 @@
 * [ ] Publish the draft release pointing to the existing tag
 * [ ] Monitor task group created from the tag to make sure everything is built and published
 * [ ] Manually check package repositories after publish is complete
-  * [ ] https://pypi.org/project/deepspeech/
-  * [ ] https://pypi.org/project/deepspeech-tflite/
-  * [ ] https://pypi.org/project/deepspeech-gpu/
-  * [ ] https://www.npmjs.com/package/deepspeech
-  * [ ] https://www.npmjs.com/package/deepspeech-tflite
-  * [ ] https://www.npmjs.com/package/deepspeech-gpu
-  * [ ] https://www.nuget.org/packages/DeepSpeech
-  * [ ] https://www.nuget.org/packages/DeepSpeech-TFLite
-  * [ ] https://www.nuget.org/packages/DeepSpeech-GPU
-* [ ] Check that new version is the default on https://deepspeech.readthedocs.io/
-* [ ] Make the new version the default on https://github.com/mozilla/DeepSpeech-examples
+  * [ ] https://pypi.org/project/stt/
+  * [ ] https://pypi.org/project/stt-tflite/
+  * [ ] https://pypi.org/project/stt-gpu/
+  * [ ] https://www.npmjs.com/package/stt
+  * [ ] https://www.npmjs.com/package/stt-tflite
+  * [ ] https://www.npmjs.com/package/stt-gpu
+  * [ ] https://www.nuget.org/packages/STT
+  * [ ] https://www.nuget.org/packages/STT-TFLite
+  * [ ] https://www.nuget.org/packages/STT-GPU
+* [ ] Check that new version is the default on https://stt.readthedocs.io/
+* [ ] Make the new version the default on https://github.com/coqui-ai/STT-examples
